@@ -6,3 +6,5 @@ venv/
 node_modules/
 dist/
 backend/screening_db.json
+backend/screening.db
+backend/.Rhistory

@@ -1,0 +1,8 @@
+name = "shariah-screener-api"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "shariah-screener-db"
+database_id = "c1c54053-dae2-471b-98dc-72fac4f864c8"

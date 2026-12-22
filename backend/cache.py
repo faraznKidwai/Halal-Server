@@ -17,3 +17,7 @@ def cache_get(key: str, ttl_seconds: int = 120) -> Any | None:
 
 def cache_set(key: str, value: Any) -> None:
     _STORE[key] = (time.time(), value)
+
+
+def cache_clear() -> None:
+    _STORE.clear()
